@@ -21,7 +21,13 @@ permalink: /weeks/week-10/
 
 後半堂講媒介怎麼改變時間的結構，從 Vonnegut 的故事曲線、電影蒙太奇、文字冒險遊戲，到德勒茲的根莖結構，最後在教室看了 Ian Cheng 的《Life After BOB》（2021）。老師說下週要做自己的時鐘。
 
+![投影片：用《驚魂記》浴室那場戲講蒙太奇]({{ '/assets/images/w10-film-montage-psycho.jpg' | relative_url }})
+
+![投影片：樹狀結構和根莖結構]({{ '/assets/images/w10-rhizome-tree.jpg' | relative_url }})
+
 ![Ian Cheng《Life After BOB》]({{ '/assets/images/w10-life-after-bob.jpg' | relative_url }})
+
+![教室放映《Life After BOB》的畫面]({{ '/assets/images/w10-life-after-bob-screening.jpg' | relative_url }})
 
 ## FRICTION｜摩擦
 
@@ -32,6 +38,8 @@ permalink: /weeks/week-10/
 ## CONNECTION｜連結
 
 Peters 把時間分成 chronos 跟 kairos。chronos 是一格一格、平均往前走的時間，kairos 是時機，是「就是現在」的那一刻。他說時鐘看起來在量 chronos，其實大部分在處理 kairos。
+
+![Peters 第 5 章：時鐘在問現在要做什麼]({{ '/assets/images/w10-peters-clocks-kairos.jpg' | relative_url }})
 
 我覺得頭髮跟鬍子比較像 kairos。通常是某一天照鏡子覺得該剪了，那時候才知道時間到了。前幾週養酸種也是這樣，我都是看氣泡有沒有長過橡皮筋才決定要不要餵。
 

@@ -19,6 +19,8 @@ permalink: /weeks/week-11/
 
 接著老師介紹了很多跟時間有關的作品，像謝德慶的《Time Clock Piece》、Maarten Baas 的《Real-time: sweepers clock》、Félix González-Torres 的《"Untitled" (Perfect Lovers)》。之後是 Timekeeping 工作坊，我們這組四個人做了一個「強迫休息的時鐘」：在紙膠帶上寫各種會覺得自己有在休息的事，隨機貼滿鐘面，時針、分針、秒針指到的三件事就要一起做。我們的想法是，現在的鐘都在叫人工作，所以我們反過來，做一個叫人休息的鐘。
 
+![González-Torres《"Untitled" (Perfect Lovers)》，兩個並排的時鐘]({{ '/assets/images/w11-perfect-lovers-slide.jpg' | relative_url }})
+
 <!-- 照片待補：11/17 紙膠帶原型（手機裡有的話） -->
 
 老師要我們下週把改良的時鐘帶回教室。11 月 20 日我先想把它放大到戶外，用空拍機拍，後來覺得尺度太大，想改成一間房間代表一個生命在休息。我在筆記本上把鐘面畫成 12 格，試著把世界各地動物的即時直播放進去，哪隻動物剛睡著，指針就指向那一格。
@@ -37,9 +39,13 @@ permalink: /weeks/week-11/
 
 試動物直播那版的時候，我同時盯著 12 格畫面看誰睡著了，覺得自己很像動物保全。
 
+![11/20 晚上測試 12 格動物直播]({{ '/assets/images/w11-animal-live-12grid.jpg' | relative_url }})
+
 ## CONNECTION｜連結
 
 Bastian 說，現在全世界用原子鐘對時，每一秒都一樣平均，會讓人以為自己跟世界是同步的，但其實看不到冰川在融化、物種在消失。她提議用對溫度很敏感的海龜當作時鐘，去跟一個會受環境影響的生命對時。
+
+![Bastian 讀本裡講海龜時鐘的段落]({{ '/assets/images/w11-bastian-turtle-clock.jpg' | relative_url }})
 
 我覺得我們的休息鐘也是在做類似的事。組員的作息本來都不一樣，這個鐘想做的是讓大家一起把「什麼時候休息、怎麼休息」交給一個不歸人管的東西。
 

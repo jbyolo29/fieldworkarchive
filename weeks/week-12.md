@@ -15,21 +15,29 @@ permalink: /weeks/week-12/
 
 ![鴿子時鐘的地面配置]({{ '/assets/images/w12-floor-clock-lying.png' | relative_url }})
 
+![鴿子時鐘四幕情境劇的簡報頁]({{ '/assets/images/w12-pigeon-skit-four-acts.jpg' | relative_url }})
+
 室內版我改成只放 4 隻動物，比較容易看出牠們在做什麼、是不是在休息。外圈放我們的 12 個休息指令，只有一根指針，哪隻動物在睡，指針就轉過去，大家就做指到的那件事。最後用的是鳥羽水族館的海獺、海生館的白鯨、東京的老貓和成都的貓熊。
 
 ![下雨室內版的動物休息鐘]({{ '/assets/images/w12-animal-rest-clock.png' | relative_url }})
 
 這週的閱讀是 Ursula K. Le Guin 的〈The Carrier Bag Theory of Fiction〉和姜峯楠的〈妳一生的故事〉（電影《異星入境》的原著）。Le Guin 說人類最早的工具可能不是打獵用的矛，而是用來裝東西、帶回去分享的袋子，小說也可以像一個袋子，裝進日常、關係和還沒結束的事情。姜峯楠小說裡外星人的文字是圓形的，過去和未來是同時看見的。
 
+![Le Guin〈The Carrier Bag Theory of Fiction〉]({{ '/assets/images/w12-leguin-carrier-bag.jpg' | relative_url }})
+
 下半堂是 What if? Futures 的卡牌工作坊。我們這組留下的世界觀卡是「所有疾病都有解藥」「慢慢來」「動物信差」，角色是漂泊者、調解者、撿拾者、醫生，最後抽到的任務是「為一項新運動寫規則」。「慢慢來」跟「動物信差」剛好很像我們這兩週在做的動物休息鐘。
 
 ![What if? Futures 工作坊抽到的卡]({{ '/assets/images/w12-whatif-cards.jpg' | relative_url }})
+
+![我們這組寫的新運動規則草稿]({{ '/assets/images/w12-whatif-sport-rules.jpg' | relative_url }})
 
 ## FRICTION｜摩擦
 
 室內版在課堂上一直出狀況。一開始字太大把動物擋住了。換成即時直播以後，好幾格畫面裡都是空的，沒有動物，只好一直換頻道。
 
 後來發現指針其實是隨機轉的，並沒有真的在看動物，就改成直接看動物的動靜。改完又遇到 3、6、9、12 剛好卡在兩隻動物中間，沒辦法做指令，只好把外圈轉歪 15 度。
+
+![課堂上測試時的畫面，好幾格看不到動物]({{ '/assets/images/w12-animal-clock-live-debug.jpg' | relative_url }})
 
 還有一個問題是，只看動靜判斷有沒有在休息，準嗎？每隻動物也不太一樣，老貓睡著幾乎不動，白鯨就算在休息也還是會慢慢游。最後改成每隻動物跟自己平常的動靜比。
 
